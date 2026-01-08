@@ -1,0 +1,7 @@
+server:
+    port: 8761
+
+eureka:
+    client:
+      fetch-registry: false #i dont want to fetch registries from any other eureka server
+      register-with-eureka: false
